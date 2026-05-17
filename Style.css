@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    background: #87ceeb;
+}
+
+.scene{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+
+/* SKY */
+.sky img{
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* CITY */
+.city img{
+    position: absolute;
+    bottom: 180px;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+}
+
+/* ROAD */
+.road-line img{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    z-index: 3;
+}
+
+/* WAVING MAN */
+.wave img{
+    position: absolute;
+    bottom: 180px;
+    right: 60px;
+    width: 120px;
+    z-index: 5;
+}
+
+/* WALKING PERSON */
+.walking img{
+    position: absolute;
+    bottom: 170px;
+    left: 120px;
+    width: 90px;
+    z-index: 5;
+    animation: walk 10s linear infinite;
+}
+
+@keyframes walk{
+    0%{
+        right: -100px;
+    }
+    100%{
+        right: 100%;
+    }
+}
+
+/* BIRDS */
+.Bird img{
+    position: absolute;
+    top: 80px;
+    right: -300px;
+    width: 250px;
+    z-index: 1;
+    animation: flyBirds 25s linear infinite;
+}
+
+@keyframes flyBirds{
+    0%{
+        left: -300px;
+    }
+    100%{
+        left: 120%;
+    }
+}
+
+/* SECOND BIRD */
+.birt-two img{
+    position: absolute;
+    top: 150px;
+    right: -150px;
+    width: 120px;
+    z-index: 1;
+    animation: birdTwo 18s linear infinite;
+}
+
+@keyframes birdTwo{
+    0%{
+        right: -150px;
+    }
+    100%{
+        right: 120%;
+    }
+}
+
+/* HELICOPTER */
+.chopper img{
+    position: absolute;
+    top: 100px;
+    right: -300px;
+    width: 220px;
+    z-index: 4;
+    animation: helicopter 20s linear infinite;
+}
+
+@keyframes helicopter{
+    0%{
+        left: -300px;
+    }
+    100%{
+        left: 120%;
+    }
+}
+
+/* PLANE */
+.plane img{
+    position: absolute;
+    top: 40px;
+    left: -400px;
+    width: 300px;
+    z-index: 2;
+    animation: planeFly 30s linear infinite;
+}
+
+@keyframes planeFly{
+    0%{
+        left: -400px;
+    }
+    100%{
+        left: 120%;
+    }
+}
+
+/* STREET LIGHT */
+.street-light img{
+    position: absolute;
+    bottom: 180px;
+    left: 250px;
+    width: 120px;
+    z-index: 4;
+}
+
+/* SIGN POST */
+.sign-post img{
+    position: absolute;
+    bottom: 180px;
+    right: 200px;
+    width: 100px;
+    z-index: 4;
+}
+
+/* CAR ONE */
+.car-one img{
+    position: absolute;
+    bottom: 40px;
+    left: -300px;
+    width: 220px;
+    z-index: 6;
+    animation: carOne 12s linear infinite;
+}
+
+@keyframes carOne{
+    0%{
+        left: -300px;
+    }
+    100%{
+        left: 120%;
+    }
+}
+
+/* BICYCLE */
+.bicycle img{
+    position: absolute;
+    bottom: 80px;
+    right: -200px;
+    width: 120px;
+    z-index: 6;
+    animation: bicycleRide 14s linear infinite;
+}
+
+@keyframes bicycleRide{
+    0%{
+        right: -200px;
+    }
+    100%{
+        right: 120%;
+    }
+}
+
+/* CAR TWO */
+.car-two img{
+    position: absolute;
+    bottom: 20px;
+    left: -300px;
+    width: 250px;
+    z-index: 6;
+    animation: carTwo 10s linear infinite;
+}
+
+@keyframes carTwo{
+    0%{
+        right: -300px;
+    }
+    100%{
+        right: 120%;
+    }
+}
+
+/* BIKE */
+.bike-one img{
+    position: absolute;
+    bottom: 60px;
+    right: -200px;
+    width: 140px;
+    z-index: 6;
+    animation: bikeMove 9s linear infinite;
+}
+
+@keyframes bikeMove{
+    0%{
+        left: -200px;
+    }
+    100%{
+        left: 120%;
+    }
+}
+
+/* CAR THREE */
+.car-three img{
+    position: absolute;
+    bottom: 100px;
+    left: -250px;
+    width: 220px;
+    z-index: 5;
+    animation: carThree 16s linear infinite;
+}
+
+@keyframes carThree{
+    0%{
+        left: -250px;
+    }
+    100%{
+        left: 120%;
+    }
+}
+
+/* TRUCK ONE */
+.truck-one img{
+    position: absolute;
+    bottom: 10px;
+    left: -350px;
+    width: 320px;
+    z-index: 7;
+    animation: truckOne 18s linear infinite;
+}
+
+@keyframes truckOne{
+    0%{
+        left: -350px;
+    }
+    100%{
+        left: 120%;
+    }
+}
+
+/* TRUCK TWO */
+.truck-two img{
+    position: absolute;
+    bottom: 120px;
+    right: -350px;
+    width: 280px;
+    z-index: 5;
+    animation: truckTwo 20s linear infinite;
+}
+
+@keyframes truckTwo{
+    0%{
+        right: -350px;
+    }
+    100%{
+        right: 120%;
+    }
+}
